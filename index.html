@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="all">
+  <header><h1>Pomo<span>doro</span> Timer</h1></header>
+
+  <div class="mode"> 
+        <button>👨🏽Travail</button>
+        <button>⏸ Pause</button>
+  </div>
+<div class="timer-container">
+  <div class="timer-display">
+    <div class="circle-✨"></div>
+    <div class="time-text">25:00</div>
+    <div class="status">TRAVAIL</div>
+  </div>
+</div>
+
+  <div class="buttons">
+    <button id="btn-start" onclick="toggleTimer()">START</button>
+    <button onclick="resetTimer()">RESET</button>
+  </div>
+
+  <p id="sessions">0 session(s)</p>
+
+</div>  
+<div class="bas_général">
+    <div class="bas_unique">
+        <label for="travail-input">Travail(min)</label>
+        <input id="travail-input" min="1" max="60" type="number" value="25">
+    </div>
+    <div class="bas_unique">
+        <label for="Pause-input">Pause(min)</label>
+        <input id="Pause-input" min="1" max="60" type="number" value="5">
+    </div>
+
+    <script src="script.js"></script>
+</div>
+
+</body>
+</html>
